@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr" data-base="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Méthode · Caisse de chômage Unia</title>
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23C21F2C' width='32' height='32' rx='4'/%3E%3Crect fill='white' x='8' y='14' width='16' height='4'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/notosans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/unia.css">
+<script defer src="assets/data.js"></script>
+<script defer src="assets/engine.js"></script>
+<script defer src="assets/app.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main" data-k="a11y.skip">Aller au contenu</a>
+<div class="svc"><div class="wrap"><span data-k="svc.t">Concept indépendant – démonstration non officielle, données fictives</span><div class="langs" id="langs"><button data-l="fr" type="button">FR</button><button data-l="de" type="button">DE</button><button data-l="it" type="button">IT</button></div></div></div>
+<header class="top"><div class="wrap"><a class="brand" href="index.html"><span class="mk" aria-hidden="true"></span><b>Caisse de chômage</b><span data-k="h.prog">Unia · assistance</span></a></div>
+<div class="wrap"><nav class="tabs" id="tabs" aria-label="Navigation"><a href="index.html" data-k="nav2.pitch">Vision</a><a href="outils/simulateur.html" data-k="nav2.sim">Simulateur</a><a href="outils/priorisation.html" data-k="nav2.prio">Priorisation</a><a href="outils/pilotage.html" data-k="nav2.dash">Pilotage</a><a href="outils/processus.html" data-k="nav2.proc">Processus</a><a href="outils/cas-usage.html" data-k="nav2.uc">Cas d'usage</a><a href="methodologie.html" data-k="nav2.meth" class="on" aria-current="page">Méthode</a></nav></div></header>
+<main id="main">
+
+<section class="s"><div class="wrap"><div class="head reveal"><div class="eyebrow" data-k="meth.eb">Méthode</div><h1 data-k="meth.h">Comment les francs sont obtenus</h1><p class="lead" data-k="meth.l">La formule, les notes, les coûts, et ce que le moteur ne décide pas.</p></div>
+<div class="prose reveal" data-k="meth.md"><p>Les montants de ce site sortent du même moteur que le simulateur. Ce sont des estimations. Les hypothèses se valident avec la caisse. Rien ici n'est un résultat officiel, ni un devis.</p>
+<h2>1. Le gain d'une tâche</h2>
+<p>Pour chaque cas : volume annuel × part concernée × adoption × minutes × 80 francs de l'heure × 0,8. Le 80 et le 0,8 sont des hypothèses (coût chargé, part vraiment réaffectable). Le volume est soit un chiffre publié utilisé comme proxy, soit une hypothèse nommée dans la fiche. Aucun cas ne compte des jours d'indemnité en moins, ni des versements indus évités : ces effets ne sont pas démontrés.</p>
+<p>Plusieurs cas touchent le même dossier (dépôt, suivi, complétude). Le portefeuille additionne les minutes. Il faut les revoir ensemble, sinon le total compte deux fois la même heure.</p>
+<h2>2. L'impact et la faisabilité</h2>
+<p>Cinq notes d'impact et cinq de faisabilité, de 1 à 5. Le gain financier (I1) est calculé, pas saisi. Les seuils sont 0,5, 2, 4 et 8 millions de francs par an. Une pénalité retire 0, 0,25 ou 0,5 point de faisabilité selon que le risque est faible, moyen ou élevé. La limite entre « élevé » et « plus faible » est 3.</p>
+<ul>
+<li>Gains rapides : impact et faisabilité élevés.</li>
+<li>Paris stratégiques : impact élevé, faisabilité plus faible. On prépare le cadre, on ne lance pas.</li>
+<li>Compléments : faisables, impact plus faible. On les groupe.</li>
+<li>À reporter : les deux sont plus faibles.</li>
+</ul>
+<h2>3. Les coûts, à l'échelle d'une couche</h2>
+<p>Le périmètre chiffré d'abord est une couche d'assistance, pas un nouveau système de paiement. Les trois gestes sont dans la preuve de dix semaines. Les autres cas ne refont pas la couche : ils ajoutent une configuration.</p>
+<p>Six postes, chacun une hypothèse, pas un devis. Colonnes : prudent, moyen, ambitieux. Le prudent porte le chiffre haut. Il n'y a pas de majoration cachée par-dessus.</p>
+<ul>
+<li>Preuve : dix semaines, une équipe, données de test, les trois gestes. 220'000, 150'000 et 90'000 francs.</li>
+<li>Intégration : lecture des eServices et du dossier déjà là, journal des validations, aucune écriture SIPAC. 200'000, 120'000 et 70'000 francs, une fois.</li>
+<li>Hébergement en Suisse : un environnement pour la couche, par an. 60'000, 36'000 et 24'000 francs. Ce n'est pas l'hébergement de SIPAC.</li>
+<li>Consommation de modèles : un appel court. 0,07, 0,03 et 0,015 franc par appel. Le volume suit l'adoption.</li>
+<li>Exploitation : tenir les textes et les journaux. Environ 0,8, 0,5 et 0,3 équivalent plein temps à 80 francs de l'heure, soit 110'000, 70'000 et 40'000 francs par an.</li>
+<li>Gouvernance et conformité : relecture protection des données, et le contrôle qu'une personne nommée valide. 70'000, 45'000 et 25'000 francs par an.</li>
+</ul>
+<p>La configuration d'un cas hors preuve est un palier de 35'000, 20'000 ou 12'000 francs s'il est simple, davantage si la faisabilité technique est plus basse. UC-01, UC-02 et UC-03 sont dans la preuve : leur configuration n'est pas comptée une seconde fois.</p>
+<p>Le seuil de rentabilité est le gain annuel en régime, coûts inchangés, à partir duquel la valeur à cinq ans atteint zéro. Le gain est des heures valorisées. L'indemnité de gestion 2025 (65'854'370 francs) donne l'échelle. Le calcul n'en fait pas une économie.</p>
+<p>Les flux des cinq ans sont ramenés à aujourd'hui avec un taux de 3 %, hypothèse. La montée en charge est 20 %, 50 %, 80 %, puis 100 %.</p>
+<h2>4. Ce que le moteur ne décide pas</h2>
+<p>Le quadrant sort des notes et du gain. Il ne dit pas qu'un cas est légitime. La décision de droit reste à la caisse (art. 81 LACI). L'art. 21 LPD vise une décision individuelle fondée exclusivement sur un traitement automatisé : aucun cas de ce portefeuille ne décide.</p></div></div></section>
+<section class="s alt" id="architecture"><div class="wrap narrow">
+ <h2 data-k="arch.h">Où la couche se pose</h2>
+ <p class="body" data-k="arch.p">Au-dessus des canaux existants, en lecture. Les personnes assurées restent sur l'eService. Les gestionnaires restent sur le dossier électronique. SIPAC reste l'outil de saisie. L'essai n'ajoute pas un système de paiement.</p>
+</div></section>
+<section class="s" id="securite"><div class="wrap narrow">
+ <h2 data-k="sec.h">Protection des données et secret</h2>
+ <p class="body" data-k="sec.p">Le guide du SECO pour la LACI et la LSE (3e édition, état au 1er janvier 2026) rappelle le secret de l'art. 33 LPGA et de l'art. 105 LACI, ainsi que l'art. 320 du code pénal. L'essai sur données réelles attend l'analyse d'impact et l'accord de la personne en charge de la protection des données à la caisse. Les données de test du prototype sont inventées. Rien n'est envoyé hors de Suisse.</p>
+</div></section>
+<section class="s alt" id="gouvernance"><div class="wrap narrow">
+ <h2 data-k="gov.h">Qui décide pendant l'essai</h2>
+ <p class="body" data-k="gov.p">La caisse tient le produit et les données. Une équipe volontaire. Un arrêt possible à la semaine 10. Le projet de décision (UC-08) n'est pas dans ces dix semaines.</p>
+</div></section>
+<section class="s"><div class="wrap"><h2 data-k="src.h">Sources</h2><div data-k="meth.sources"><ol class="srclist">
+<li><a href="https://caissechomage.unia.ch/">Caisse de chômage Unia</a></li>
+<li><a href="https://caissechomage.unia.ch/services/inscription">Inscription</a> — présence, choix de la caisse, délai d'inscription</li>
+<li><a href="https://caissechomage.unia.ch/indemnite/indemnites-de-chomage/envoyer-des-documents">Envoyer des documents</a> — pièces, dossier électronique depuis mi-2013, centres de scan</li>
+<li><a href="https://unia.ch/fileadmin/user_upload/Ueber-uns/Unia-in-Zahlen/2026-Bericht-Jahresrechnung_2025.pdf">Rapport annuel 2025</a> — 65 agences, 95'065 personnes, 729'746 versements, 1'772 millions, 29,36 %, indemnité de gestion 65'854'370</li>
+<li><a href="https://www.seco.admin.ch/dam/fr/sd-web/WLWyG4984kPU/Jahresbericht%20Ausgleichsfonds%20der%20ALV%20-%20Jahresrechnung%202025.pdf">Fonds de compensation 2025</a> — caisse n° 60, taux de chômage 2,8 %, 133'712 personnes au chômage en moyenne</li>
+<li><a href="https://www.arbeit.swiss/fr/centre-dinformation/sipacfutur-nouveau-systeme-de-paiement-des-caisses-de-chomage">SIPAC 2.0</a></li>
+<li><a href="https://www.metas.admin.ch/fr/newnsb/hXEFAyNgE2pQ">Réception globale, 3 septembre 2026</a></li>
+<li><a href="https://www.arbeit.swiss/fr/demandeurs-demploi/eservices-et-formulaires-pour-lindemnite-de-chomage">eServices et formulaires</a></li>
+<li><a href="https://www.arbeit.swiss/fr/demandeurs-demploi/faq-sur-lindemnite-de-chomage">FAQ indemnité</a></li>
+<li><a href="https://www.fedlex.admin.ch/eli/cc/1982/2184_2184_2184/fr">LACI</a> · <a href="https://www.fedlex.admin.ch/eli/cc/1983/1205_1205_1205/fr">OACI</a> · <a href="https://www.fedlex.admin.ch/eli/cc/2022/491/fr">LPD</a> · <a href="https://www.fedlex.admin.ch/eli/cc/2002/510/fr">LPGA</a></li>
+<li><a href="https://www.arbeit.swiss/api/media/fileservice/sdweb-docs-prod-arbeitswiss-files/files/2026/10/15/6b4a74c0-81d7-4c48-a551-9d46b7963048.pdf">Guide protection des données LACI / LSE</a> · <a href="https://www.arbeit.swiss/fr/centre-dinformation/publications-fr">page des publications</a></li>
+<li><a href="https://www.hermes.admin.ch/fr/gestion-de-projet/resultats/etude.html">HERMES, résultat « étude »</a> — la Confédération compare coûts, utilité et risques avant un projet</li>
+</ol></div></div></section>
+
+</main>
+<section class="gloss"><div class="wrap"><details><summary data-k="gl.t">Mots du métier</summary><dl>
+<div><dt>EPT</dt><dd data-k="gl.0">Équivalent plein temps : 1'680 heures productives dans le modèle, une hypothèse.</dd></div>
+<div><dt>VAN</dt><dd data-k="gl.1">Valeur actuelle nette : gains moins coûts sur 5 ans, ramenés à aujourd'hui.</dd></div>
+<div><dt>ROI</dt><dd data-k="gl.2">Retour sur 5 ans : ce que rapporte chaque franc investi, en valeur d'aujourd'hui.</dd></div>
+<div><dt>POC</dt><dd data-k="gl.3">Preuve de concept : un essai court, sur données de test, avec un critère d'arrêt.</dd></div>
+<div><dt>ORP</dt><dd data-k="gl.4">Office régional de placement. La caisse lit la date d'inscription. Elle ne place pas.</dd></div>
+<div><dt>LACI</dt><dd data-k="gl.9">Loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, RS 837.0. OACI : ordonnance, RS 837.02.</dd></div>
+<div><dt>SIPAC</dt><dd data-k="gl.7">Système de paiement des caisses. En service pour l'indemnité depuis le 6 janvier 2026. Ce site ne propose pas de le modifier.</dd></div>
+<div><dt>IPA</dt><dd data-k="gl.ipa">Indications de la personne assurée, formulaire de fin de mois. En allemand : Angaben der versicherten Person (AVP). En italien : indicazioni della persona assicurata.</dd></div>
+<div><dt>LPD</dt><dd data-k="gl.10">Loi fédérale sur la protection des données, RS 235.1. L'art. 21 vise les décisions individuelles exclusivement automatisées.</dd></div>
+<div><dt>AIPD</dt><dd data-k="gl.11">Analyse d'impact relative à la protection des données, avant tout essai sur des données réelles.</dd></div>
+</dl></details></div></section>
+<footer><div class="wrap"><b data-k="f.t">Romain Magnin · décembre 2026 · concept indépendant</b><p class="srcs" data-k="f.n">Démonstration non officielle. Pas de logo de la caisse. Les personnes du prototype sont inventées. Les francs du modèle sont des hypothèses, sauf les chiffres publics cités avec leur lien.</p><p class="srcs"><a href="mailto:romain.magnin@gmail.com">romain.magnin@gmail.com</a> · <a href="https://www.linkedin.com/in/romainmagnin/">LinkedIn</a> · <a href="../index.html" data-k="f.proto">Ouvrir le prototype</a></p></div></footer>
+<div class="sheet-bg" id="sheetBg"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><div class="sh"><h3 id="shT"></h3><button class="x" id="shX" type="button">×</button></div><div class="sb" id="shB"></div></div>
+</body></html>
