@@ -1,11 +1,16 @@
 
+.svc{background:#c21f2c}
 .svc .wrap{height:auto;min-height:36px;padding-top:8px;padding-bottom:8px;align-items:flex-start}
 .svc .wrap>span{white-space:normal;overflow:visible;text-overflow:clip}
 .hero2 h1,.head h1{max-width:18em}
 .brand .mk{width:6px;height:26px;background:var(--red);display:inline-block;flex:none}
 .card p{margin-top:8px}
 .facts dd,.prose p,.prose li{overflow-wrap:anywhere}
-@media (max-width:719px){.cta-row{flex-wrap:wrap}.cta-row .btn{width:100%;text-align:center}}
+.head .eyebrow{display:none}
+@media (max-width:719px){
+  .cta-row{flex-wrap:wrap}.cta-row .btn{width:100%;text-align:center}
+  .seg{flex-wrap:wrap!important;overflow:visible!important;white-space:normal!important}
+}
 #scenP,#scenAll,#costPosts{overflow-x:auto}
 #scenP table,#scenAll table,#costPosts table{width:100%;min-width:0;font-size:15px}
 #scenP td:first-child,#scenAll td:first-child,#costPosts td:first-child{font-weight:650}
