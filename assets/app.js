@@ -58,7 +58,7 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-uc]"
  var p=e.target.closest("[data-gop]");if(p){e.preventDefault();closeSheet();goProc(p.getAttribute("data-gop"))}});
 /* ---------- processes ---------- */
 var PS={cat:"orp",sel:null,open:-1};
-function goProc(id){if(!has("pdet")){location.href="index.html#"+id;return}var p=prById(id);if(!p)return;PS.cat=prC(p);PS.sel=id;PS.open=-1;renderProc();$("pdet").scrollIntoView({behavior:"smooth",block:"start"})}
+function goProc(id){if(!has("pdet")){location.href=BASE+"outils/processus.html#"+id;return}var p=prById(id);if(!p)return;PS.cat=prC(p);PS.sel=id;PS.open=-1;renderProc();$("pdet").scrollIntoView({behavior:"smooth",block:"start"})}
 function renderProc(){var seg=$("pseg");if(!PROCS.length){$("pdet").innerHTML='<div class="empty">'+u("empty").replace("{f}","data/processes.json")+'</div>';return}
  seg.innerHTML=["orp","cai","emp","pil"].map(function(c){var n=PROCS.filter(function(p){return prC(p)===c}).length;return'<button data-c="'+c+'" class="'+(PS.cat===c?"on":"")+'">'+u("cat")[c]+' <span class="c">'+n+'</span></button>'}).join("");
  var ps=PROCS.filter(function(p){return prC(p)===PS.cat});if(!PS.sel||!ps.some(function(p){return p.id===PS.sel}))PS.sel=ps[0]&&ps[0].id;
